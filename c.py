@@ -3,8 +3,9 @@
 print("1 for Addition")
 print("2 for Subtraction")
 print("3 for Multilication")
-print("3 for Division")
-
+print("4 for Division")
+print("5 for square")
+print("6 for squareroot")
 
 choice = int(input("Enter the no as per you want to perform : "))
 
@@ -35,6 +36,17 @@ elif(choice == 4):
     num2 = float(input("Your 2nd no is : "))
     Result = num1/num2
     print("Result" , Result)
+
+elif(choice == 5):        
+    num1 = float(input("Your 1st no is : "))
+    num2 = float(input("Your 2nd no is : "))
+    Result = num1**num2
+    print("Result" , Result)
+
+elif(choice == 6):
+    num = int(input("Enter your num : "))    
+    Result = num**0.5
+    print(f"Result {Result} is the squareroot of {num}" )
 
 else:
     print("You entered wrong input")
